@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, sou o Dérick 👋
 
-<!--
-**derick-dourado-dev/derick-dourado-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor web em construção — com base em front-end e foco crescente no back-end com JavaScript e Node.js.
 
-Here are some ideas to get you started:
+Desde pequeno computadores sempre me chamaram atenção. O que me trouxe para programação foi enxergar código como resolução de problemas: lógica, estrutura, e a satisfação de fazer algo funcionar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Venho de 2 anos em vendas — aprendi a entender o que o cliente precisa, me comunicar com clareza e cumprir o que foi combinado. Levo isso para o código.
+
+---
+
+## Stack atual
+
+- Front-end — HTML5, CSS3, SASS, Tailwind CSS, JavaScript
+
+- Ferramentas — Git, GitHub, terminal Linux (básico)
+
+- Estudando — JavaScript avançado → Node.js → full-stack
+
+---
+
+## O que você vai encontrar aqui
+
+Projetos de estudo e portfólio — feitos com intenção, versionados desde o início, com READMEs que explicam o que foi construído e por quê.
+
+---
+
+📍 Brasília, DF · 📧 derick.dourado.dev@gmail.com
+
+Aberto a oportunidades de estágio ou júnior — CLT, presencial, híbrido ou remoto.
